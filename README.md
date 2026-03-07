@@ -23,6 +23,8 @@
 
 `Node.js`：`v18.17.1`（`DIY`：通过 `nvmd` 快速切换）
 
+`Vue`：`v3.3.4`（`create-vue` 当时支持的最新版本）
+
 `Webpack` 相关版本：
 
 - `webpack@5.88.2`
@@ -30,4 +32,6 @@
 - `webpack-dev-server@4.15.1`
 
 `VSCode` 插件：`Code Runner`
+
+
 
