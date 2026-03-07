@@ -1,0 +1,12 @@
+{
+    "vue.splitEditors.icon": true,
+    "volar.splitEditors.layout.left": [
+        "template",
+        "script",
+        "scriptSetup",
+    ],
+    "volar.splitEditors.layout.right": [
+        "styles",
+        "customBlocks"
+    ],
+}
